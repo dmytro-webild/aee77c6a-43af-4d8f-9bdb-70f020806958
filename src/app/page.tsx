@@ -103,7 +103,7 @@ export default function LandingPage() {
           href: "#features",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/monochrome-soccer-fans-cheering_23-2151530192.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/monochrome-soccer-fans-cheering_23-2151530192.jpg?_wi=1"
       imageAlt="Dynamic cricket match in action with players and a crowded stadium"
       mediaAnimation="slide-up"
       avatars={[
@@ -188,31 +188,31 @@ export default function LandingPage() {
         {
           title: "Real-time Live Scores",
           description: "Get instant updates on every ball, wicket, and boundary from matches around the globe. Never miss a moment with our lightning-fast scoreboards.",
-          imageSrc: "http://img.b2bpic.net/free-photo/data-stats-around-person-doing-physical-activity_23-2150165172.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/data-stats-around-person-doing-physical-activity_23-2150165172.jpg?_wi=1",
           imageAlt: "Smartphone displaying live cricket scores",
         },
         {
           title: "In-depth Match Analysis",
           description: "Access expert commentary, post-match breakdowns, and statistical insights to understand every strategic play and player performance. From tactical deep dives to player form, we cover it all.",
-          imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-writing-flipchart_1262-1789.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-writing-flipchart_1262-1789.jpg?_wi=1",
           imageAlt: "Cricket analyst reviewing match statistics on a screen",
         },
         {
           title: "Engaging Fantasy Leagues",
           description: "Compete with friends and fans by building your dream team. Track player performance and climb the leaderboards in our exciting fantasy cricket leagues. Experience the thrill of managing your own squad.",
-          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379356.jpg?_wi=1",
           imageAlt: "Group of friends playing fantasy cricket on laptops",
         },
         {
           title: "Comprehensive Player Profiles",
           description: "Explore detailed statistics, career highlights, and personal journeys of your favorite cricketers, past and present. Discover records, milestones, and fascinating facts.",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-male-baseball-player_23-2151023603.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-male-baseball-player_23-2151023603.jpg?_wi=1",
           imageAlt: "Professional portrait of a cricket player",
         },
         {
           title: "Latest Team News & Updates",
           description: "Stay informed with breaking news, team selections, injury reports, and exclusive interviews from all the major cricket teams. Get insider scoops and pre-match insights.",
-          imageSrc: "http://img.b2bpic.net/free-photo/tech-people-trying-achieve-ambitious-sustainability-goals_23-2150950185.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tech-people-trying-achieve-ambitious-sustainability-goals_23-2150950185.jpg?_wi=1",
           imageAlt: "Cricket team celebrating together",
         },
         {
@@ -345,7 +345,7 @@ export default function LandingPage() {
           tag: "Fan Favorite",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-positive-executive-work_1098-519.jpg",
           avatarAlt: "Avatar of Rohan Sharma",
-          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-soccer-fans-cheering_23-2151530192.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/monochrome-soccer-fans-cheering_23-2151530192.jpg?_wi=2",
           imageAlt: "happy young man smiling at camera",
         },
         {
@@ -357,7 +357,7 @@ export default function LandingPage() {
           tag: "Fantasy Player",
           avatarSrc: "http://img.b2bpic.net/free-photo/close-up-woman-smiling-her-lover_23-2148240724.jpg",
           avatarAlt: "Avatar of Aisha Khan",
-          imageSrc: "http://img.b2bpic.net/free-photo/data-stats-around-person-doing-physical-activity_23-2150165172.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/data-stats-around-person-doing-physical-activity_23-2150165172.jpg?_wi=2",
           imageAlt: "happy young man smiling at camera",
         },
         {
@@ -369,7 +369,7 @@ export default function LandingPage() {
           tag: "Cricket Analyst",
           avatarSrc: "http://img.b2bpic.net/free-photo/serious-senior-businessman-walking-outside-modern-office-building_1139-1081.jpg",
           avatarAlt: "Avatar of David Miller",
-          imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-writing-flipchart_1262-1789.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/content-senior-businessman-writing-flipchart_1262-1789.jpg?_wi=2",
           imageAlt: "happy young man smiling at camera",
         },
         {
@@ -381,7 +381,7 @@ export default function LandingPage() {
           tag: "Community Member",
           avatarSrc: "http://img.b2bpic.net/free-photo/brunette-blogger-using-mobile-phone_23-2148192238.jpg",
           avatarAlt: "Avatar of Priya Singh",
-          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379356.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379356.jpg?_wi=2",
           imageAlt: "happy young man smiling at camera",
         },
         {
@@ -393,7 +393,7 @@ export default function LandingPage() {
           tag: "Dedicated Fan",
           avatarSrc: "http://img.b2bpic.net/free-photo/crazy-businessman-worried-expression_1194-3679.jpg",
           avatarAlt: "Avatar of Chris Green",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-male-baseball-player_23-2151023603.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-male-baseball-player_23-2151023603.jpg?_wi=2",
           imageAlt: "happy young man smiling at camera",
         },
         {
@@ -405,7 +405,7 @@ export default function LandingPage() {
           tag: "Casual Viewer",
           avatarSrc: "http://img.b2bpic.net/free-photo/beautiful-woman-cafe-with-boyfriend_273609-12678.jpg",
           avatarAlt: "Avatar of Fatima Zahra",
-          imageSrc: "http://img.b2bpic.net/free-photo/tech-people-trying-achieve-ambitious-sustainability-goals_23-2150950185.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/tech-people-trying-achieve-ambitious-sustainability-goals_23-2150950185.jpg?_wi=2",
           imageAlt: "happy young man smiling at camera",
         },
       ]}
